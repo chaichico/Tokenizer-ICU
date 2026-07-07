@@ -1,0 +1,8 @@
+[app]
+title = "ICU Tokenizer API"
+version = "1.0.0"
+port = 8000
+
+[opensearch]
+host = "https://opensearch-node:9200"
+user = "admin"

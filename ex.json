@@ -1,0 +1,60 @@
+{
+    "tokens": [
+        {
+            "token": "ฉัน",
+            "start_offset": 0,
+            "end_offset": 3,
+            "type": "<ALPHANUM>",
+            "position": 0
+        },
+        {
+            "token": "ชอบ",
+            "start_offset": 3,
+            "end_offset": 6,
+            "type": "<ALPHANUM>",
+            "position": 1
+        },
+        {
+            "token": "กิน",
+            "start_offset": 6,
+            "end_offset": 9,
+            "type": "<ALPHANUM>",
+            "position": 2
+        },
+        {
+            "token": "ข้าว",
+            "start_offset": 9,
+            "end_offset": 13,
+            "type": "<ALPHANUM>",
+            "position": 3
+        },
+        {
+            "token": "ผัด",
+            "start_offset": 13,
+            "end_offset": 16,
+            "type": "<ALPHANUM>",
+            "position": 4
+        },
+        {
+            "token": "กะเพรา",
+            "start_offset": 16,
+            "end_offset": 22,
+            "type": "<ALPHANUM>",
+            "position": 5
+        },
+        {
+            "token": "หมู",
+            "start_offset": 22,
+            "end_offset": 25,
+            "type": "<ALPHANUM>",
+            "position": 6
+        },
+        {
+            "token": "สับ",
+            "start_offset": 25,
+            "end_offset": 28,
+            "type": "<ALPHANUM>",
+            "position": 7
+        }
+    ]
+}
